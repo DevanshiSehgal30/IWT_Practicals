@@ -1,0 +1,19 @@
+PRACTICAL NO.: 10
+
+PRACTICAL TITLE:
+Improve a College/Student Webpage with Accessibility Features.
+
+AIM:
+To improve a college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS (external stylesheet).
+
+DESCRIPTION:
+This practical presents a College Student Portal with clearly organized student details, courses, announcements, campus facilities, profile form, feedback form, examination schedule, and achievements. Semantic sections organize the content. The student image includes alternative text, and form controls have labels or meaningful input descriptions. Navigation links and standard form controls support keyboard use. The page uses a structured layout to make information easier to find and understand.
+
+OUTPUT:
+A College Student Portal webpage is displayed with student details and photo, course list, announcements, campus facilities, profile and feedback forms, examination schedule, and student achievements. Accessible labels and alternative text are included in the page.

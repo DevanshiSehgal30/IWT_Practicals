@@ -1,0 +1,19 @@
+PRACTICAL NO.: 3
+
+PRACTICAL TITLE:
+Build a Department Webpage Using Semantic HTML5 Elements.
+
+AIM:
+To build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates a department webpage for the School of Computing and Digital Innovation. It uses semantic HTML5 elements to organize information into sections such as the department introduction, academic subjects, student activities, highlights, upcoming events, contact information, and footer.
+
+OUTPUT:
+A department webpage displaying information about the School of Computing and Digital Innovation in a structured layout.

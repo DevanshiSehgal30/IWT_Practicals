@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #263449;
+}
+header {
+    background: #183153;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+nav {
+    background: #24527a;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+}
+h2 {
+    color: #183153;
+    margin-top: 0;
+}
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.card {
+    flex: 1 1 200px;
+    background: #e5eef7;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+}
+button, .btn-label {
+    display: inline-block;
+    background: #24527a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13.33px;
+    font-family: Arial, sans-serif;
+}
+button:hover, .btn-label:hover {
+    background: #183153;
+}
+footer {
+    background: #183153;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* CSS-only "Learn More" message (replaces JavaScript) */
+.msg-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.msg-toggle:focus-visible + .btn-label {
+    outline: 3px solid #f0a500;
+}
+#message {
+    display: none;
+}
+.msg-toggle:checked ~ #message {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+    .container {
+        width: 94%;
+    }
+}
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 7mm;
+    }
+    body {
+        background: white;
+        font-size: 11px;
+    }
+    header {
+        padding: 12px;
+    }
+    nav {
+        padding: 8px;
+    }
+    .container {
+        width: 100%;
+        margin: 12px auto;
+    }
+    .section {
+        padding: 12px;
+        margin-bottom: 10px;
+    }
+    .card {
+        padding: 12px;
+    }
+    footer {
+        padding: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ABC College of Technology</h1>
+    <p>Knowledge • Innovation • Excellence</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+    <section class="section" id="home">
+        <h2>Welcome to Our College</h2>
+        <p>We provide quality education and opportunities
+        for students to develop their skills and knowledge.</p>
+        <input type="radio" id="learn" class="msg-toggle">
+        <label for="learn" class="btn-label">Learn More</label>
+        <p id="message">Welcome! Explore our courses and facilities.</p>
+    </section>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>ABC College focuses on academic excellence,
+        practical learning, innovation, and student development.</p>
+    </section>
+
+    <section class="section" id="courses">
+        <h2>Our Courses</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>B.Tech CSE</h3>
+                <p>Computer Science and Engineering</p>
+            </div>
+            <div class="card">
+                <h3>B.Tech IT</h3>
+                <p>Information Technology</p>
+            </div>
+            <div class="card">
+                <h3>BBA</h3>
+                <p>Business Administration</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@abccollege.edu</p>
+        <p>Phone: +91 9876543210</p>
+        <a href="mailto:info@abccollege.edu">
+            Send an Email
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 ABC College of Technology</p>
+    <p>All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

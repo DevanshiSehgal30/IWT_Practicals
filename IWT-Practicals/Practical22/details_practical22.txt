@@ -1,0 +1,19 @@
+PRACTICAL NO.: 22
+
+PRACTICAL TITLE:
+Deploy a Static Website on GitHub Pages.
+
+AIM:
+To deploy a tested and optimized static website on GitHub Pages by creating and configuring the repository and uploading the required website files.
+
+SOFTWARE USED:
+Visual Studio Code, Google Chrome, Git and GitHub.
+
+TECHNOLOGY USED:
+HTML5, CSS3, Git and GitHub Pages.
+
+DESCRIPTION:
+This practical deploys a "Travel Explorer" static website. Steps: create a new public GitHub repository, upload index.html (and other site files), open Settings > Pages, select the main branch and root folder as the source, and save. GitHub then publishes the site at https://username.github.io/repository-name/. The website itself is a responsive travel page with a hero section, three destination cards (New York, Paris, Tokyo) and an about section. The "Explore Now" button shows its message using only HTML and CSS (a hidden radio button, a label and the :checked selector).
+
+OUTPUT:
+A live, publicly accessible Travel Explorer website hosted on GitHub Pages.

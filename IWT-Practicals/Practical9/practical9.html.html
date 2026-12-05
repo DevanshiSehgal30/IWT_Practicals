@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Portal | Sunrise College</title>
+</head>
+<body bgcolor="#d1c4e9" text="#222222">
+<table width="700" align="center" cellpadding="8" cellspacing="0" bgcolor="#f3e5f5">
+<tr><td bgcolor="#4a148c"><header>
+<h1 align="center"><font color="#ffffff">Sunrise College Student Portal</font></h1>
+<nav align="center"><a href="#home"><font color="#ffffff">Home</font></a> | <a href="#notices"><font color="#ffffff">Notices</font></a> | <a href="#messages"><font color="#ffffff">Messages</font></a> | <a href="#feedback"><font color="#ffffff">Feedback</font></a> | <a href="#contact"><font color="#ffffff">Contact</font></a></nav>
+</header></td></tr>
+<tr><td><main>
+<section id="home">
+<h2><font color="#4a148c">Welcome, Student</font></h2>
+<p>Use this portal to check notices, view results, pay fees and send feedback. Click a button below to go straight to what you need.</p>
+<p align="center"><button type="button">View Results</button> <button type="button">Pay Fees</button> <button type="button">Download Timetable</button> <button type="button">Contact Office</button></p>
+</section>
+<section id="notices">
+<h2><font color="#4a148c">Latest Notices</font></h2>
+<table border="1" width="100%" cellpadding="4" cellspacing="0">
+<tr bgcolor="#ce93d8"><th>Date</th><th align="left">Notice</th><th>Status</th></tr>
+<tr><td align="center">05 Dec 2026</td><td>Semester 3 exam forms open</td><td align="center">Open</td></tr>
+<tr><td align="center">12 Dec 2026</td><td>Fee payment last date</td><td align="center">Pending</td></tr>
+<tr><td align="center">20 Dec 2026</td><td>Winter break begins</td><td align="center">Upcoming</td></tr>
+</table>
+</section>
+<section id="messages">
+<h2><font color="#4a148c">System Messages</font></h2>
+<table width="100%" cellpadding="5" cellspacing="3">
+<tr><td bgcolor="#c8e6c9"><font color="#1b5e20">Success: Your profile was updated successfully.</font></td></tr>
+<tr><td bgcolor="#fff9c4"><font color="#827717">Warning: Your fee payment is due on 12 December 2026.</font></td></tr>
+<tr><td bgcolor="#ffcdd2"><font color="#b71c1c">Error: Wrong password. Please try again.</font></td></tr>
+</table>
+</section>
+<section id="feedback">
+<h2><font color="#4a148c">Student Feedback Form</font></h2>
+<form action="feedback.php" method="post">
+<table border="1" width="100%" cellpadding="5" cellspacing="0">
+<tr><td width="18%">Name *</td><td><input type="text" name="name" size="18" required placeholder="Full name"></td><td width="18%">Roll No *</td><td><input type="text" name="roll" size="12" required placeholder="26CSE1234"></td></tr>
+<tr><td>Password *</td><td><input type="password" name="pass" size="18" required minlength="8"></td><td>Course</td><td><select name="course"><option>B.Tech</option><option>B.Sc</option><option>BCA</option><option>MBA</option></select></td></tr>
+<tr><td>Type</td><td colspan="3"><input type="radio" name="type" value="suggestion" checked> Suggestion <input type="radio" name="type" value="complaint"> Complaint <input type="radio" name="type" value="appreciation"> Appreciation</td></tr>
+<tr><td valign="top">Message *</td><td colspan="3"><textarea name="msg" rows="3" cols="50" required minlength="10" placeholder="Write at least 10 characters"></textarea></td></tr>
+<tr><td colspan="4" align="center"><input type="checkbox" name="agree" required> I confirm that the details given are correct.</td></tr>
+<tr bgcolor="#ce93d8"><td colspan="4" align="center"><input type="submit" value="Submit Feedback"> <input type="reset" value="Clear"> <button type="button">Cancel</button></td></tr>
+</table>
+</form>
+</section>
+<section id="contact">
+<hr>
+<p align="center">Need help? Email <a href="mailto:help@sunrise.edu">help@sunrise.edu</a> | Office hours: 9 AM to 4 PM</p>
+</section>
+</main></td></tr>
+<tr><td bgcolor="#4a148c"><footer align="center"><font color="#ffffff">&copy; 2026 Sunrise College | Student Portal</font></footer></td></tr>
+</table>
+</body>
+</html>

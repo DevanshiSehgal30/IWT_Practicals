@@ -1,0 +1,19 @@
+PRACTICAL NO.: 14
+
+PRACTICAL TITLE:
+Develop a Responsive Food Menu Using CSS Flexbox.
+
+AIM:
+To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3 (Flexbox and media queries).
+
+DESCRIPTION:
+This practical creates a responsive food menu webpage named 'CRAVE'. The page contains a header and navigation, a hero section, and food cards for items such as burger, pizza, pasta, salad, milkshake, ice cream, iced coffee, and grill platter. CSS Flexbox is used to align the header, arrange menu cards, control spacing, and allow cards to wrap onto new rows. Flexible sizing and a media query adjust the layout for smaller screens. A combo offer and footer complete the page.
+
+OUTPUT:
+A responsive 'CRAVE' food menu webpage is displayed with navigation, a hero section, food cards showing images, names, prices and descriptions, a combo offer, and footer. The card layout adjusts to fit smaller screen sizes.

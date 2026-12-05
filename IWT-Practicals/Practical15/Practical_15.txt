@@ -1,0 +1,21 @@
+PRACTICAL NO.: 15
+
+PRACTICAL TITLE:
+Create a Responsive News Portal Webpage Using CSS Media Queries.
+
+AIM:
+To create a responsive news portal webpage that works across mobile phones, tablets, and desktops using viewport settings, flexible layouts, relative sizing, breakpoints, and CSS media queries.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a responsive webpage for a Daily News Portal. The webpage contains a header with a navigation menu, a breaking news section, a featured news story, latest news cards, a trending news sidebar, news categories, an about section, a newsletter subscription area, and a footer.
+
+CSS Flexbox is used to arrange the webpage content. Media queries are applied at different screen widths to adjust the layout for tablets and mobile phones. On smaller screens, the featured story and main layout become vertically arranged, the sidebar takes full width, and news cards adjust their width to fit the screen. A separate print layout is also included for A4 page printing.
+
+OUTPUT:
+A responsive Daily News Portal webpage that adjusts its layout for desktop, tablet, and mobile screen sizes.

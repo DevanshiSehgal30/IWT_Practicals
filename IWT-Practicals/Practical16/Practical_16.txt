@@ -1,0 +1,21 @@
+PRACTICAL NO.: 16
+
+PRACTICAL TITLE:
+Develop a Student Profile Webpage Using CSS Pseudo-Classes and Pseudo-Elements.
+
+AIM:
+To develop a student profile webpage using CSS pseudo-classes and pseudo-elements. The pseudo-elements ::before and ::after are used to insert decorative content without modifying the HTML.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a student profile webpage containing a header, profile photo, student name, course details, about section, education details, skills, interests, contact information, and footer.
+
+CSS pseudo-elements such as ::before, ::after, and ::first-letter are used to add decorative symbols, heading accents, and special styling to the first letter of a paragraph. Pseudo-classes such as :hover, :active, :focus, and :nth-child() are used to change the appearance of links, buttons, input fields, and list items during user interaction. A print media rule is also included to adjust the webpage for printing.
+
+OUTPUT:
+A styled student profile webpage demonstrating CSS pseudo-classes and pseudo-elements through interactive effects and decorative content.

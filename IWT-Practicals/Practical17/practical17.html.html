@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Design Gallery</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f7;
+    padding: 20px;
+    color: #333;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+header {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    animation: slideDown 1s ease;
+}
+header h1 {
+    margin-bottom: 10px;
+}
+h2 {
+    text-align: center;
+    color: #243b55;
+    margin: 25px 0 15px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.card {
+    width: 30%;
+    min-width: 190px;
+    background: #f5f7fa;
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0002;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 8px 15px #0003;
+}
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.5s;
+}
+.card img:hover {
+    transform: scale(1.08) rotate(2deg);
+}
+.card h3 {
+    color: #243b55;
+    margin: 12px 0;
+}
+.card p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+button {
+    background: #243b55;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+button:hover {
+    background: orange;
+    color: black;
+    transform: scale(1.1);
+}
+button:active {
+    transform: scale(0.95);
+}
+.features {
+    background: #eef3f8;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+.features li {
+    padding: 7px;
+}
+.animated-box {
+    width: 75px;
+    height: 75px;
+    background: orange;
+    border-radius: 12px;
+    margin: 25px auto;
+    animation: bounce 2s infinite;
+}
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-18px);
+    }
+}
+@media(max-width:600px) {
+    .container {
+        padding: 15px;
+    }
+    .card {
+        width: 100%;
+    }
+}
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 8mm;
+    }
+    body {
+        padding: 0;
+        background: white;
+    }
+    .container {
+        padding: 12px;
+    }
+    .card {
+        width: 30%;
+    }
+    header, .animated-box {
+        animation: none;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+    <h1>Creative Design Gallery</h1>
+    <p>Explore CSS Transforms, Transitions and Animations</p>
+</header>
+<h2>Our Creative Collection</h2>
+<div class="gallery">
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Nature">
+    <h3>Nature Design</h3>
+    <p>Beautiful nature photography with smooth image effects.</p>
+    <button>Explore More</button>
+</div>
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Night Sky">
+    <h3>Night Sky</h3>
+    <p>A creative collection of sky and landscape photography.</p>
+    <button>Explore More</button>
+</div>
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=500" alt="Workspace">
+    <h3>Modern Workspace</h3>
+    <p>Explore modern designs with attractive card animations.</p>
+    <button>Explore More</button>
+</div>
+</div>
+<section class="features">
+    <h2>CSS Effects Used</h2>
+    <ul>
+        <li>Transform: Scale, Rotate and Translate</li>
+        <li>Transition: Smooth changes on hover</li>
+        <li>Animation: Moving elements using keyframes</li>
+        <li>Hover Effects: Interactive cards and buttons</li>
+    </ul>
+</section>
+<h2>Animated Element</h2>
+<div class="animated-box"></div>
+<footer>
+    <p>© 2026 Creative Design Gallery | Practical 17</p>
+</footer>
+</div>
+</body>
+</html>

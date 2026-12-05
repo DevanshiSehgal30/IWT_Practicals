@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f7;
+    padding: 20px;
+    color: #333;
+}
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+header {
+    text-align: center;
+    background: #183b65;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+header h1::after {
+    content: " ★";
+    color: orange;
+}
+header p {
+    margin-top: 10px;
+}
+.profile {
+    text-align: center;
+    padding: 20px;
+}
+.profile img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 4px solid #183b65;
+}
+.profile h2 {
+    color: #183b65;
+    margin: 10px;
+}
+.profile h2::before {
+    content: "✦ ";
+    color: orange;
+}
+section {
+    background: #f5f8fc;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #183b65;
+    border-radius: 6px;
+}
+section h3 {
+    color: #183b65;
+    margin-bottom: 12px;
+}
+section h3::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: orange;
+    margin-top: 6px;
+}
+.about p::first-letter {
+    font-size: 25px;
+    font-weight: bold;
+    color: #183b65;
+}
+ul {
+    padding-left: 25px;
+}
+li {
+    padding: 7px;
+}
+li:nth-child(odd) {
+    background: #e1eaf5;
+}
+li:hover {
+    color: #183b65;
+    font-weight: bold;
+}
+.skills span {
+    display: inline-block;
+    background: #183b65;
+    color: white;
+    padding: 9px 15px;
+    margin: 5px;
+    border-radius: 20px;
+}
+.skills span:hover {
+    background: orange;
+    color: black;
+}
+a {
+    color: #183b65;
+    text-decoration: none;
+}
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+a:active {
+    color: red;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+input:focus {
+    outline: 2px solid #183b65;
+    background: #eef5ff;
+}
+button {
+    padding: 10px 20px;
+    background: #183b65;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: orange;
+    color: black;
+}
+button:active {
+    transform: scale(0.95);
+}
+footer {
+    background: #183b65;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+footer::before {
+    content: "Thank you for visiting! ";
+    color: orange;
+}
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 8mm;
+    }
+    body {
+        padding: 0;
+        background: white;
+    }
+    .container {
+        padding: 12px;
+    }
+    section {
+        margin: 10px 0;
+        padding: 12px;
+    }
+    header {
+        padding: 18px;
+    }
+    button {
+        display: none;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+    <h1>My Student Profile</h1>
+    <p>Welcome to My Personal Webpage</p>
+</header>
+
+<div class="profile">
+    <img src="photo.jpeg"
+         alt="Student Profile Photo">
+    <h2>Devanshi</h2>
+    <p>B.Tech Computer Science Engineering</p>
+    <p>Chitkara University</p>
+</div>
+
+<section class="about">
+    <h3>About Me</h3>
+    <p>I am a computer science student interested
+       in technology, web development and learning
+       new skills.</p>
+</section>
+
+<section>
+    <h3>Education</h3>
+    <ul>
+        <li>B.Tech Computer Science</li>
+        <li>Higher Secondary Education</li>
+        <li>Secondary Education</li>
+    </ul>
+</section>
+
+<section class="skills">
+    <h3>My Skills</h3>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>C Programming</span>
+    <span>Problem Solving</span>
+</section>
+
+<section>
+    <h3>My Interests</h3>
+    <ul>
+        <li>Web Development</li>
+        <li>Creative Designing</li>
+        <li>Technology</li>
+    </ul>
+</section>
+
+<section>
+    <h3>Contact Me</h3>
+    <p>Email: student@example.com</p>
+    <p>Website:
+        <a href="https://www.chitkara.edu.in">
+        Chitkara University</a>
+    </p>
+    <input type="text" placeholder="Enter your name">
+    <button>Submit</button>
+</section>
+
+<footer>
+    © 2026 Student Profile
+</footer>
+</div>
+</body>
+</html>

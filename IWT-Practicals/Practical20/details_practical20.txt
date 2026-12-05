@@ -1,0 +1,19 @@
+PRACTICAL NO.: 20
+
+PRACTICAL TITLE:
+Identify and Correct Errors in a College Website Using Browser Developer Tools.
+
+AIM:
+To identify and correct incorrectly aligned elements, non-working links, and HTML and CSS errors in a college website using Browser Developer Tools, and to validate the corrected HTML and CSS code.
+
+SOFTWARE USED:
+Visual Studio Code, Google Chrome (Developer Tools), and W3C HTML and CSS Validators.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical corrects a college website for ABC College of Technology. Using the Elements, Console and Network panels of Chrome DevTools, errors were identified and fixed: alignment was corrected with Flexbox and proper margins, navigation links were connected to matching section IDs, overlapping content was fixed with box-sizing, spacing was corrected, a media query was added for responsiveness, and the non-working "Learn More" button was corrected so that it works using only HTML and CSS (a hidden radio button, a label and the :checked selector show the message). The corrected code was then validated.
+
+OUTPUT:
+A corrected college website with proper alignment, working navigation links, a responsive layout and a working "Learn More" button.

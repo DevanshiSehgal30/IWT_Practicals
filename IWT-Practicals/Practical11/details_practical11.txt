@@ -1,0 +1,19 @@
+PRACTICAL NO.: 11
+
+PRACTICAL TITLE:
+Create a Webpage Styled Using Inline, Internal and External CSS.
+
+AIM:
+To create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colours, units, typography, and basic text styling.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3 (inline, internal, and external CSS).
+
+DESCRIPTION:
+This practical creates a webpage titled 'Mastering CSS Architecture and Typography'. External CSS is linked through the stylesheet file style11.css, internal CSS is written inside the style element in the head, and an inline style is applied directly to an HTML element. The page demonstrates CSS selectors, colour values, measurement units, typography, text alignment, indentation, letter spacing, text decoration, text shadow, and multi-column text layout.
+
+OUTPUT:
+A styled webpage titled 'Mastering CSS Architecture & Typography' is displayed. It contains sections explaining CSS cascade origins and selectors, colour spaces and units, and typography essentials, with different text styles and a multi-column layout.

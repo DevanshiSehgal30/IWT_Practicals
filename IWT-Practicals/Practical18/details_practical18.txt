@@ -1,0 +1,19 @@
+PRACTICAL NO.: 18
+
+PRACTICAL TITLE:
+Develop a Web Page Layout Using Bootstrap Grid System and Utility Classes.
+
+AIM:
+To design a college department webpage using the Bootstrap Grid System and Utility Classes.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5, CSS3 and Bootstrap 5.
+
+DESCRIPTION:
+This practical creates a Computer Science Department webpage. The layout uses the Bootstrap 12-column grid (row, col-md-4, col-md-5, col-md-6, col-md-7) and gutter classes (g-3). Utility classes such as fw-bold, text-center, mb-0, my-4, mt-2, px-4 and align-items-center control spacing, alignment and typography. The page includes a navbar with a CSS-only collapsible menu (no JavaScript), hero section, About, Programs and Facilities sections, a notice box and a footer.
+
+OUTPUT:
+A responsive department webpage whose sections rearrange from multiple columns on desktop to a single column on mobile screens.

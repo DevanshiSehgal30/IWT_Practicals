@@ -1,0 +1,19 @@
+PRACTICAL NO.: 19
+
+PRACTICAL TITLE:
+Build a Student Portal Interface Using Bootstrap Components.
+
+AIM:
+To build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5, CSS3 and Bootstrap 5.
+
+DESCRIPTION:
+This practical creates a Student Portal webpage. It uses a Bootstrap navbar with a CSS-only collapsible menu (no JavaScript) for responsive navigation, a hero banner with a button, and a dashboard of three cards (My Courses, Timetable, Results) arranged with the grid system. A student information form uses form-control, form-select, textarea, submit and reset buttons. A contact support section and footer complete the page.
+
+OUTPUT:
+A responsive student portal with a collapsible navigation menu, dashboard cards, a student information form and contact details.

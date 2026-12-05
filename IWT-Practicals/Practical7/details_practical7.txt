@@ -1,0 +1,19 @@
+PRACTICAL NO.: 7
+
+PRACTICAL TITLE:
+Enhance the Student Registration Form Using HTML5 Validation.
+
+AIM:
+To enhance a student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical improves the student registration form by adding validation rules to its input fields. Required fields must be completed before submission. Pattern attributes check formats such as a 10-digit mobile number and roll number. Minimum and maximum values restrict numeric and date inputs. Minlength and maxlength control the length of text, while email input checks the email format. Title attributes provide messages describing the expected input.
+
+OUTPUT:
+A Student Registration Portal with validation is displayed. The browser checks required fields and input formats and shows validation messages when entered information does not meet the specified rules.

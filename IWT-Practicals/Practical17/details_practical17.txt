@@ -1,0 +1,19 @@
+PRACTICAL NO.: 17
+
+PRACTICAL TITLE:
+Develop a Website Using CSS Transforms, Transitions and Keyframe Animations.
+
+AIM:
+To develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a "Creative Design Gallery" webpage. Cards lift and scale on hover using transform and transition. Images zoom and rotate slightly on hover. Buttons change colour and scale on hover and press. The header slides down on page load and an orange box bounces continuously using @keyframes animations. The page is responsive with a media query and print styles.
+
+OUTPUT:
+A gallery webpage with three image cards, animated header, interactive hover effects on cards, images and buttons, and a continuously bouncing animated element.

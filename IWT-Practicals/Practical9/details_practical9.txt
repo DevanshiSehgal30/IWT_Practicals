@@ -1,0 +1,19 @@
+PRACTICAL NO.: 9
+
+PRACTICAL TITLE:
+Create a College/Student Portal Webpage with Navigation, Forms and Feedback Messages.
+
+AIM:
+To create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages, applying basic UI/UX principles.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates a Sunrise College Student Portal. A navigation menu links to the Home, Notices, Messages, Feedback, and Contact sections. The home section provides quick-action buttons. A table displays the latest notices and their status. System messages are shown in separate success, warning, and error styles. A student feedback form collects the student's name, roll number, password, course, feedback type, and message. Consistent colours and clearly grouped sections make the interface easier to use.
+
+OUTPUT:
+A Student Portal webpage is displayed with a navigation menu, welcome section, action buttons, latest notices table, system messages, student feedback form, and contact information.

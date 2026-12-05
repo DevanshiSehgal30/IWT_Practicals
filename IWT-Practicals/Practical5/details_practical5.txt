@@ -1,0 +1,19 @@
+PRACTICAL NO.: 5
+
+PRACTICAL TITLE:
+Create a College Event Webpage Incorporating Images, Audio and Video.
+
+AIM:
+To create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates a College Events webpage that displays information about the Science Expo, Music Night, and Alumni Meet. A table is used to present event names, images, dates, details, activities, and highlights. The HTML5 img element displays event pictures, the video element embeds a campus tour video with controls, and the audio element provides playback controls for the college anthem.
+
+OUTPUT:
+A College Events webpage is displayed with an event table containing images and details, followed by a campus tour video player and a college anthem audio player.

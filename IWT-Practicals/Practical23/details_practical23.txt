@@ -1,0 +1,19 @@
+PRACTICAL NO.: 23
+
+PRACTICAL TITLE:
+Maintenance of a Deployed Website.
+
+AIM:
+To perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+SOFTWARE USED:
+Visual Studio Code, Google Chrome, Chrome DevTools, W3C HTML and CSS Validators, and Lighthouse.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical maintains the ABC College website. Content was updated (academic calendar, student activities, library and laboratory information), internal links were matched to section IDs and external and email links were checked, and the code was validated with the W3C validators. Accessibility was improved with semantic elements, aria-label, aria-live and visible focus outlines. Responsive behavior was verified in DevTools device mode using media queries. The "Check Update" button shows its message using only HTML and CSS (a hidden radio button, a label and the :checked selector).
+
+OUTPUT:
+An updated college website with working links, valid HTML and CSS, improved accessibility and a layout that adapts to different screen sizes.

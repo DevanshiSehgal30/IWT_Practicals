@@ -1,0 +1,25 @@
+PRACTICAL NO.: 2
+
+PRACTICAL TITLE: Create a Basic HTML5 Webpage for a Personal Profile.
+
+AIM: To create a basic HTML5 webpage for a personal profile
+demonstrating the HTML5 document structure, headings, paragraphs, text
+formatting, comments, and hyperlinks.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGIES USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical creates a personal profile webpage. It
+includes a page title, headings, paragraphs, text formatting, navigation
+hyperlinks, and sections such as About Me, Interests and Hobbies, Goals
+and Ambitions, and Contact. CSS is used to style the page with colours,
+spacing, tables, and layout.
+
+OUTPUT: A styled personal profile webpage displaying the student’s
+introduction, interests, goals, contact information, and profile
+photograph.
+
+FILE NOTE: The HTML code refers to an image named photo.jpeg. Keep the
+image file in the same folder as the HTML file so that the photograph
+can appear on the webpage.

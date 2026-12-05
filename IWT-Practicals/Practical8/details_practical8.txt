@@ -1,0 +1,19 @@
+PRACTICAL NO.: 8
+
+PRACTICAL TITLE:
+Prepare an Online College Course Webpage Using Meta Tags and Basic SEO Practices.
+
+AIM:
+To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates an online Web Development Course webpage for Green Valley College. It includes a suitable page title, character encoding and viewport meta tags, and a favicon. Semantic elements such as header, nav, main, article, section, aside, and footer organize the page content. Headings describe the course overview, details, syllabus, eligibility, instructor, and enrollment information. Descriptive text and a meaningful page structure support basic search engine optimization.
+
+OUTPUT:
+An online Web Development Course webpage for Green Valley College is displayed with a header, navigation links, course image and overview, course details table, syllabus, instructor information, enrollment section, and footer.

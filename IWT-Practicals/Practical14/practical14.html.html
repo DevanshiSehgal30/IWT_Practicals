@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crave Food Menu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#eee8df;font-family:Arial;padding:20px}
+.page{max-width:800px;margin:auto;background:#fffaf2;padding:30px;border-radius:12px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #eadfd2;padding-bottom:15px}
+.logo{font-size:25px;font-weight:bold;color:#e66b35}
+nav{display:flex;gap:15px;font-size:12px}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
+h1{font: bold 48px Georgia;color:#29231f}
+h1 span{color:#e66b35;font-style:italic}
+.hero p{color:#756a60;margin-top:10px;font-size:13px}
+.stamp{border:2px dashed #e66b35;border-radius:50%;padding:25px;color:#e66b35;font-weight:bold}
+h2{font:26px Georgia;margin:10px 0 15px}
+.menu{display:flex;flex-wrap:wrap;gap:12px}
+.card{flex:1 1 calc(25% - 12px);min-width:130px;background:white;border-radius:12px;overflow:hidden;border:1px solid #eadfd2;display:flex;flex-direction:column}
+.card img{width:100%;height:110px;object-fit:cover}
+.info{padding:10px;display:flex;flex-direction:column;flex:1}
+.top{display:flex;justify-content:space-between;gap:5px}
+h3{font: bold 14px Georgia}
+.price{color:#e66b35;font-weight:bold;font-size:12px}
+.info p{font-size:10px;color:#756a60;margin-top:7px;line-height:1.5}
+.tag{color:#496b50;font-size:9px;margin-top:7px;font-weight:bold}
+.combo{display:flex;justify-content:space-between;align-items:center;background:#f6e9dc;padding:18px;border-radius:12px;margin-top:20px}
+.combo p{font-size:11px;color:#756a60;margin-top:5px}
+.combo strong{font-size:24px;color:#c95022}
+footer{display:flex;justify-content:space-between;border-top:1px solid #eadfd2;margin-top:20px;padding-top:15px;font-size:10px;color:#756a60}
+@media(max-width:550px){
+body{padding:5px}
+.page{padding:18px}
+nav{gap:7px;font-size:9px}
+h1{font-size:35px}
+.stamp{padding:15px}
+.card{flex-basis:calc(50% - 12px)}
+}
+@media print{
+@page{size:A4 portrait;margin:0}
+body{padding:0;background:white}
+.page{width:210mm;height:297mm;max-width:none;padding:10mm;border-radius:0}
+.card{flex-basis:calc(25% - 12px);min-width:0}
+.card img{height:29mm}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+<header>
+<div class="logo">✦ CRAVE.</div>
+<nav><span>HOME</span><span>MENU</span><span>ABOUT</span><span>CONTACT</span></nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Good Food.<br><span>Good Mood.</span></h1>
+<p>Fresh flavours, delicious meals and happiness in every bite!</p>
+</div>
+<div class="stamp">100%<br>FRESH</div>
+</section>
+
+<h2>Our Delicious Menu 🍽️</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_300,h_300,c_fit/FOOD_CATALOG/IMAGES/CMS/2024/11/29/dc90cc06-f883-430d-be4b-75141c8064d9_6b832721-694c-4df4-96f0-308388144da0.jpg" alt="Burger">
+<div class="info"><div class="top"><h3>Burger</h3><span class="price">₹199</span></div><p>Cheesy burger with fresh vegetables.</p><span class="tag">★ Bestseller</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza">
+<div class="info"><div class="top"><h3>Pizza</h3><span class="price">₹249</span></div><p>Delicious pizza with mozzarella cheese.</p><span class="tag">★ Favourite</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400" alt="Pasta">
+<div class="info"><div class="top"><h3>Pasta</h3><span class="price">₹229</span></div><p>Creamy white sauce Italian pasta.</p><span class="tag">Chef's Pick</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Salad">
+<div class="info"><div class="top"><h3>Salad</h3><span class="price">₹179</span></div><p>Healthy and fresh vegetable salad.</p><span class="tag">Healthy Choice</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400" alt="Shake">
+<div class="info"><div class="top"><h3>Milkshake</h3><span class="price">₹149</span></div><p>Rich and creamy chocolate shake.</p><span class="tag">Sweet Treat</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400" alt="Ice cream">
+<div class="info"><div class="top"><h3>Ice Cream</h3><span class="price">₹129</span></div><p>Delicious ice cream with toppings.</p><span class="tag">Dessert</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400" alt="Coffee">
+<div class="info"><div class="top"><h3>Iced Coffee</h3><span class="price">₹119</span></div><p>Refreshing chilled coffee.</p><span class="tag">Refreshing</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" alt="Grill">
+<div class="info"><div class="top"><h3>Grill Platter</h3><span class="price">₹299</span></div><p>Smoky grilled food with herbs.</p><span class="tag">Special</span></div>
+</div>
+
+</div>
+
+<div class="combo">
+<div><h3>Combo Of The Day!</h3><p>Burger + Iced Coffee = Perfect Meal</p></div>
+<strong>₹279</strong>
+</div>
+
+<footer>
+<div><b>CRAVE – EAT HAPPY!</b><br>Good food brings people together.</div>
+<div>📍 Rajpura, India<br>☎ +91 98765 43210</div>
+</footer>
+
+</div>
+</body>
+</html>

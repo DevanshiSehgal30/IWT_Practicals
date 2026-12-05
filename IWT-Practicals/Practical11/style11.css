@@ -1,0 +1,75 @@
+
+/* ===== EXTERNAL CSS (style.css): Reset, Base, Header, Headings ===== */
+
+/* Universal Selector: Reset + preserve background colors while printing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* Element Selector: Page background and base typography */
+body {
+    background-color: #cfd4dc;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #1a1f2e;
+}
+
+/* Class Selector: A4 sheet */
+.sheet {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Header with gradient background */
+.hero {
+    padding: 9mm 10mm 7mm 10mm;
+    background: linear-gradient(120deg, #1b2a7a 0%, #5b21d6 100%);
+}
+
+/* Group Selector */
+h1,
+h2 {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5pt;
+}
+
+/* Heading 1 */
+h1 {
+    font-size: 24pt;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+/* ID Selector */
+#subtitle {
+    margin-top: 3mm;
+    font-size: 10.5pt;
+    font-style: italic;
+    color: #e3ecff;
+}
+
+/* Class Selector: Sections */
+.section {
+    padding: 8mm 10mm 7mm 10mm;
+    border-bottom: 1px solid #d5dae6;
+}
+
+/* Descendant Selector */
+.section h2 {
+    font-size: 14pt;
+    margin-bottom: 4mm;
+}
+
+/* Pseudo-class Selector: First section heading color */
+.section:first-of-type h2 {
+    color: #0b7285;
+}

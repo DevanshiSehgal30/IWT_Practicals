@@ -1,0 +1,199 @@
+/* ===== EXTERNAL CSS (style.css): reset, base, selectors, specificity, inheritance ===== */
+
+/* ---------- ELEMENT selectors (0,0,1) ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  background-color: #cfd4dc;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;  /* inherited by all text */
+  font-size: 10pt;
+  line-height: 1.5;
+  color: #1a1f2e;                                          /* inherited by all text */
+}
+
+h1, h2 {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.5pt;
+}
+
+h1 {
+  font-size: 23pt;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 13pt;
+  margin-bottom: 3.5mm;
+}
+
+a {
+  color: #1b2a7a;
+}
+
+/* ---------- CLASS selectors (0,1,0) ---------- */
+.sheet {
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.hero {
+  padding: 8mm 10mm 6mm 10mm;
+  background: linear-gradient(120deg, #1b2a7a 0%, #5b21d6 100%);
+}
+
+.section {
+  padding: 5.5mm 10mm 4.5mm 10mm;
+  border-bottom: 1px solid #d5dae6;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 2mm;
+  border-radius: 1mm;
+  font-size: 9pt;
+  font-weight: bold;
+  font-style: normal;
+  text-indent: 0;
+  text-align: center;
+  background-color: #e2e6f0;
+}
+
+.code {
+  font-family: "Courier New", monospace;
+  font-size: 9pt;
+  font-style: normal;
+  font-weight: bold;
+  color: #1b2a7a;
+  background-color: #eceff7;
+  padding: 0 1mm;
+  border-radius: 1mm;
+}
+
+/* ---------- ID selectors (1,0,0) ---------- */
+#subtitle {
+  margin-top: 2.5mm;
+  font-size: 10.5pt;
+  font-style: italic;
+  color: #e3ecff;
+}
+
+#student-name {
+  font-size: 11.5pt;
+  color: #5b21d6;
+}
+
+/* ---------- ATTRIBUTE selectors (0,1,0) ---------- */
+a[href^="mailto"] {                 /* starts with */
+  color: #c2410c;
+  font-weight: bold;
+}
+
+a[href^="https"] {                  /* starts with https */
+  color: #0b7285;
+  font-weight: bold;
+  text-decoration: underline dotted;
+}
+
+span[data-grade="A"] {              /* exact attribute value */
+  background-color: #c9f2d6;
+  color: #14532d;
+}
+
+span[data-grade="B"] {
+  background-color: #fde9b8;
+  color: #7a4a00;
+}
+
+span[data-type~="core"] {           /* word in a space-separated list */
+  border-bottom: 2px solid #5b21d6;
+}
+
+/* ---------- COMBINED selectors ---------- */
+.snap {                             /* profile strip */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3mm;
+  margin-bottom: 4mm;
+}
+
+.snap .cell {                       /* descendant (0,2,0) */
+  background-color: #f3f5fb;
+  border: 1px solid #d5dae6;
+  border-radius: 2mm;
+  padding: 2mm 3mm;
+}
+
+.snap > .cell:first-child {         /* child + pseudo-class (0,3,0) */
+  border-top: 3px solid #5b21d6;
+}
+
+.snap .cell .label {                /* deeper descendant (0,3,0) */
+  display: block;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 1pt;
+  color: #5b6478;
+}
+
+.snap .cell strong {                /* descendant + element (0,2,1) */
+  font-size: 11pt;
+}
+
+.badge.gold {                       /* two classes (0,2,0) */
+  background-color: #ffd54a;
+  color: #4a3500;
+}
+
+/* ---------- SPECIFICITY demo ---------- */
+.demo p {                           /* (0,1,1) */
+  padding: 1.2mm 3mm;
+  margin-bottom: 1.5mm;
+  border-radius: 1mm;
+  background-color: #eef0f6;
+  font-size: 9.5pt;
+}
+
+.demo p.t1 {                        /* (0,2,1) */
+  color: #6b7280;
+}
+
+.demo p.t2 {                        /* (0,2,1) same weight, declared later: wins */
+  color: #1d4ed8;
+}
+
+.demo p#t3,
+.demo p#t4 {                        /* (1,0,1) beats any class combination */
+  color: #15803d;
+}
+
+/* ---------- INHERITANCE demo ---------- */
+#inherit-parent {
+  color: #7c2d12;                   /* inherited by child text */
+  font-family: Georgia, "Times New Roman", serif;   /* inherited */
+  font-style: italic;               /* inherited */
+  border: 2px dashed #7c2d12;       /* NOT inherited */
+  background-color: #fff4ec;        /* NOT inherited */
+  padding: 2.5mm 4mm;
+  border-radius: 2mm;
+  font-size: 9.5pt;
+}
+
+#inherit-parent p {
+  margin-bottom: 1mm;
+}
+
+#inherit-parent p.override {        /* overrides inherited colour and style */
+  color: #1a1f2e;
+  font-style: normal;
+}

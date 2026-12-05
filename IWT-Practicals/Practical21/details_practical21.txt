@@ -1,0 +1,19 @@
+PRACTICAL NO.: 21
+
+PRACTICAL TITLE:
+Test and Optimize a Responsive College Event Webpage.
+
+AIM:
+To test a responsive college event webpage containing multiple images, CSS files and media resources on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS and media resources to improve loading performance.
+
+SOFTWARE USED:
+Visual Studio Code, Google Chrome, Microsoft Edge, Mozilla Firefox, Chrome DevTools and Lighthouse.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical develops the Technova Fest 2026 college event page and tests it in multiple browsers and in device mode at different screen sizes. For performance, images are resized and compressed using URL parameters (w=600&q=70), lazy loading (loading="lazy") is applied, object-fit prevents distortion, and all CSS is kept in one compact stylesheet. A CSS grid layout adapts through media queries to 3, 2 and 1 columns. The "Register Now" button shows its message using only HTML and CSS (a hidden radio button, a label and the :checked selector).
+
+OUTPUT:
+A fast-loading, responsive college event webpage with optimized images that displays correctly across browsers and screen sizes.

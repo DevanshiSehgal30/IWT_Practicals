@@ -1,0 +1,19 @@
+PRACTICAL NO.: 13
+
+PRACTICAL TITLE:
+Design Product/Service Cards Using the CSS Box Model.
+
+AIM:
+To design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3 (external and internal CSS).
+
+DESCRIPTION:
+This practical creates a product and service card layout containing Starter Web Hosting, Pro Design Kit, and Mentor Session cards. The cards display a title, category, price, features, and action link. CSS box model properties are demonstrated through margin, padding, borders, backgrounds, width, and height. A box model diagram identifies the content, padding, border, and margin areas. A comparison of content-box and border-box explains how the box-sizing property affects the final rendered width. External CSS is linked through style13.css.
+
+OUTPUT:
+A Product Card Layout webpage is displayed with three product/service cards, a section explaining box model properties, a box model diagram, and a comparison of content-box and border-box sizing.

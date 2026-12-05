@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mastering CSS Architecture and Typography</title>
+
+  <!-- EXTERNAL CSS: reset, base, header, headings -->
+  <link rel="stylesheet" href="style11.css">
+
+  <!-- INTERNAL CSS: column layout and text styling for this page -->
+  <style>
+    .cols {
+      column-count: 3;
+      column-gap: 7mm;
+      column-rule: 1px solid #c5cbd8;
+    }
+
+    .cols p {
+      text-align: justify;
+      text-indent: 6mm;
+      font-size: 10.5pt;
+      line-height: 1.6;
+      margin-bottom: 3mm;
+      color: #1a1f2e;
+    }
+
+    
+    .key {
+      font-weight: bold;
+      font-style: italic;
+      color: #b45309;
+    }
+
+    /* Section accent colours */
+    .s2 h2 { color: #c2410c; }
+    .s3 h2 { color: #15803d; }
+
+    /* Typography demo styling */
+    .spaced { letter-spacing: 1.5pt; }
+    .shadow { text-shadow: 1px 1px 2px #9aa3b5; }
+    .dotted { text-decoration: underline dotted; }
+  </style>
+</head>
+
+<body>
+  <div class="sheet">
+
+    <div class="hero">
+      <h1>Mastering CSS Architecture &amp; Typography</h1>
+      <p id="subtitle">A single-page reference built with HTML and CSS: inline, internal and external styles.</p>
+    </div>
+
+    <div class="section s1">
+      <h2>1. Cascade Origins &amp; Precision Selectors</h2>
+      <div class="cols">
+        <p>
+          Cascading Style Sheets operate across three priority tiers.
+          <span class="key">External stylesheets</span> linked via the head govern global
+          consistency across multi-page websites, minimizing code duplication and
+          browser caching overhead.
+        </p>
+        <p>
+          <span class="key">Internal style blocks</span> reside directly within the document
+          head to control single-page structural rules, resets and theme variables
+          without requiring an extra network request.
+        </p>
+        <p>
+          <span class="key" style="color: #c0262d;">Inline style attributes</span> attach
+          directly to HTML elements, overriding external and internal declarations
+          through maximum specificity for rapid, targeted visual adjustments.
+        </p>
+        <p>
+          Precision targeting relies on selectors: the universal selector resets browser
+          defaults, type selectors style base tags, class selectors group reusable
+          patterns, ID selectors target unique landmarks, and descendant selectors
+          filter elements dynamically.
+        </p>
+      </div>
+    </div>
+
+    <div class="section s2">
+      <h2>2. Color Spaces, Fluid Units &amp; Text Styling</h2>
+      <div class="cols">
+        <p>
+          Modern CSS supports multiple color models tailored to specific workflows.
+          <span class="key">Hexadecimal codes</span> offer compact RGB representation,
+          <span class="key">RGB/RGBA functions</span> control additive screen light and
+          alpha opacity, <span class="key">HSL values</span> allow intuitive hue,
+          saturation and lightness tuning, while <span class="key">named colors</span>
+          give quick readable shortcuts.
+        </p>
+        <p>
+          Responsive scaling requires mixing absolute and relative units. Fixed pixels
+          (<span class="key">px</span>) define crisp borders, root-relative
+          <span class="key">rem</span> units maintain an accessible typographic hierarchy,
+          <span class="key">em</span> units scale proportionally with parent containers,
+          and viewport units (<span class="key">vh/vw</span>) paired with percentages
+          build fluid layouts. Print work adds <span class="key">pt</span> and
+          <span class="key">mm</span>.
+        </p>
+        <p>
+          Editorial readability depends on deliberate text styling:
+          <span class="spaced">balanced letter-spacing</span> opens uppercase headings,
+          <span class="dotted">decoration styles</span> mark links and emphasis,
+          <span class="shadow">text-shadow</span> adds depth, text-indent marks paragraph
+          openings, justified alignment creates clean column edges, and multi-column
+          properties split long copy into scannable blocks.
+        </p>
+      </div>
+    </div>
+
+    <div class="section s3">
+      <h2>3. Typography Essentials</h2>
+      <div class="cols">
+        <p>
+          <span class="key">font-family</span> sets a prioritized stack, ending with a
+          generic family such as serif, sans-serif or monospace as a safe fallback.
+        </p>
+        <p>
+          <span class="key">font-size</span>, <span class="key">font-weight</span> and
+          <span class="key">font-style</span> shape hierarchy, while
+          <span class="key">line-height</span> keeps lines comfortable to read.
+        </p>
+        <p>
+          <span class="key">text-align</span>, <span class="key">text-transform</span>
+          and <span class="key">text-decoration</span> complete the basic toolkit for
+          polished, readable pages.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

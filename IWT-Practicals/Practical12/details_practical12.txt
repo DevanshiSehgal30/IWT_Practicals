@@ -1,0 +1,19 @@
+PRACTICAL NO.: 12
+
+PRACTICAL TITLE:
+Create a Student Profile Webpage Demonstrating CSS Selectors, Specificity and Inheritance.
+
+AIM:
+To create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3 (inline, internal, and external CSS).
+
+DESCRIPTION:
+This practical creates a student profile webpage for Devanshi Sehgal. The page displays a student snapshot with program, semester, and roll number, followed by information about studies and interests. CSS examples demonstrate element selectors, class selectors, ID selectors, attribute selectors, and combined selectors. The page also demonstrates how CSS specificity determines which rule is applied and how selected text properties are inherited by child elements. External CSS is linked through style12.css and internal CSS is included in the page.
+
+OUTPUT:
+A styled Student Profile webpage is displayed with a student snapshot, profile information, selector demonstrations, and examples showing CSS specificity and inheritance.

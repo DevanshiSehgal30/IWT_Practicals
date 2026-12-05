@@ -1,0 +1,19 @@
+PRACTICAL NO.: 4
+
+PRACTICAL TITLE:
+Develop a Course Information Webpage Using Lists, Tables and Links.
+
+AIM:
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates a Web Development Course webpage. It contains a course overview, learning objectives, course topics, course schedule, skills, useful resources, assessment details, and contact information. Ordered and unordered lists are used to organize information, including nested lists for technical and personal skills. Tables display course topics and the weekly schedule. Hyperlinks provide navigation between sections and open useful learning resources.
+
+OUTPUT:
+A course information webpage titled 'Web Development Course' is displayed. It shows the course overview, learning objectives, topic and schedule tables, nested skill lists, useful resource links, assessment details, and a footer with contact information.

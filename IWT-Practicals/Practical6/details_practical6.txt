@@ -1,0 +1,19 @@
+PRACTICAL NO.: 6
+
+PRACTICAL TITLE:
+Create an HTML5 Student Registration Form.
+
+AIM:
+To create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5.
+
+DESCRIPTION:
+This practical creates a Student Registration Portal for collecting student information. The form is divided into personal details, account details, and academic details. It includes fields for name, email, mobile number, date of birth, gender, username, password, course, year, interests, address, and self-introduction. Submit, reset, and cancel buttons are provided. Labels are connected to their respective form controls.
+
+OUTPUT:
+A Student Registration Portal is displayed with a structured form containing text and password fields, radio buttons, checkboxes, dropdown menus, text areas, and form buttons.

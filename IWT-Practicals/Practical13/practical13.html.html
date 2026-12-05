@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Card Layout: The CSS Box Model</title>
+
+  <!-- EXTERNAL CSS: reset, base, cards, box model -->
+  <link rel="stylesheet" href="style13.css">
+
+  <!-- INTERNAL CSS: column layout and editorial text styling -->
+  <style>
+    .cols {
+      column-count: 3;
+      column-gap: 7mm;
+      column-rule: 1px solid #c5cbd8;
+    }
+
+    .cols p {
+      text-align: justify;
+      text-indent: 6mm;
+      font-size: 9.5pt;
+      line-height: 1.55;
+      margin-bottom: 2.5mm;
+    }
+
+    .key {
+      font-weight: bold;
+      font-style: italic;
+      color: #b45309;
+    }
+
+    .code {
+      font-family: "Courier New", monospace;
+      font-size: 9pt;
+      font-weight: bold;
+      color: #1b2a7a;
+      background-color: #eceff7;
+      padding: 0 1mm;
+      border-radius: 1mm;
+    }
+
+    .s1 h2 { color: #0b7285; }
+    .s2 h2 { color: #c2410c; }
+    .s3 h2 { color: #15803d; }
+
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8mm;
+    }
+
+    .caption {
+      font-size: 8pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1pt;
+      color: #5b6478;
+      margin-bottom: 1.5mm;
+    }
+
+    .note {
+      font-size: 8.5pt;
+      color: #3b4358;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sheet">
+
+    <div class="hero">
+      <h1>Product Card Layout: The CSS Box Model</h1>
+      <p id="subtitle">Margins, padding, borders, backgrounds, width, height and box-sizing in one card layout.</p>
+    </div>
+
+    <!-- 1. CARDS -->
+    <div class="section s1">
+      <h2>1. Product &amp; Service Cards</h2>
+      <div class="cards">
+
+        <div class="card">
+          <div class="thumb">Hosting</div>
+          <span class="tag">Service</span>
+          <h3>Starter Web Hosting</h3>
+          <p class="price">Rs. 199 / month</p>
+          <ul>
+            <li>10 GB SSD storage</li>
+            <li>Free SSL certificate</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn" href="#">Choose Plan</a>
+        </div>
+
+        <div class="card c2 featured">
+          <div class="thumb">Design Kit</div>
+          <span class="tag">Best Seller</span>
+          <h3>Pro Design Kit</h3>
+          <p class="price">Rs. 499 / one-time</p>
+          <ul>
+            <li>120 UI components</li>
+            <li>Editable templates</li>
+            <li>Lifetime updates</li>
+          </ul>
+          <a class="btn" href="#">Buy Now</a>
+        </div>
+
+        <div class="card c3">
+          <div class="thumb">Mentoring</div>
+          <span class="tag">Service</span>
+          <h3>Mentor Session</h3>
+          <p class="price">Rs. 299 / hour</p>
+          <ul>
+            <li>One-to-one video call</li>
+            <li>Portfolio review</li>
+            <li>Written feedback</li>
+          </ul>
+          <a class="btn" href="#">Book Slot</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 2. BOX MODEL PROPERTIES -->
+    <div class="section s2">
+      <h2>2. Box Model Properties Used</h2>
+      <div class="cols">
+        <p>
+          <span class="key">Margin</span> is the transparent space outside the border; the
+          cards use <span class="code">gap: 5mm</span> and <span class="code">margin-bottom</span>
+          to stay apart. <span class="key">Padding</span> is the space between the border and
+          the content, set to <span class="code">4mm</span> inside every card.
+        </p>
+        <p>
+          <span class="key">Borders</span> wrap the padding: a thin
+          <span class="code">1px</span> outline with a thick <span class="code">4px</span>
+          colored top edge. <span class="key">Backgrounds</span> fill the content and padding
+          areas, using a flat tint for cards, a gradient for thumbnails and gold for the
+          featured card.
+        </p>
+        <p>
+          <span class="key">Width and height</span> set the size of the content box. Each
+          card is <span class="code">width: 100%</span> of its grid column and
+          <span class="code">height: 88mm</span>, so all three stay identical in size no matter
+          how much text they hold.
+        </p>
+      </div>
+    </div>
+
+    <!-- 3. DIAGRAM AND BOX-SIZING -->
+    <div class="section s3">
+      <h2>3. Box Model Diagram &amp; box-sizing</h2>
+      <div class="pair">
+
+        <div>
+          <p class="caption">Anatomy of one box</p>
+          <div class="bm-margin">
+            <span class="bm-label">Margin</span>
+            <div class="bm-border">
+              <div class="bm-padding">
+                <span class="bm-label">Padding (orange ring = border)</span>
+                <div class="bm-content">Content</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="caption">Same width, padding and border</p>
+          <div class="cmp content">content-box: renders 60mm wide (50 + 6 + 4)</div>
+          <div class="cmp border">border-box: renders exactly 50mm wide</div>
+          <p class="note">
+            With <span class="code">border-box</span>, padding and border are counted inside
+            the declared width, so layouts never grow unexpectedly.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

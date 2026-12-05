@@ -1,0 +1,22 @@
+PRACTICAL NO.: 1
+
+PRACTICAL TITLE: Explain Client-Server Architecture and Observe HTTP
+Requests and Responses Using Browser Developer Tools.
+
+AIM: To understand client-server architecture and learn how a client
+communicates with a server through HTTP requests and responses.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents the concept of client-server
+architecture. It explains the roles of a client and a server, the basic
+steps involved in communication, and examples of real-life applications.
+The webpage uses headings, paragraphs, lists, tables, and images to
+organize the information.
+
+OUTPUT: A webpage explaining client-server architecture, its components,
+working process, applications, and advantages.
+
+

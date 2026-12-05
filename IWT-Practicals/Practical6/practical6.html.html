@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Portal</title>
+</head>
+<body bgcolor="#dddddd" text="#222222">
+<table width="700" align="center" cellpadding="12" cellspacing="0" bgcolor="#fffde0">
+<tr><td>
+<h2 align="center"><font color="#0000cc">Student Registration Portal</font></h2>
+<p align="center"><small>Fill in all details carefully. Fields marked * are required.</small></p>
+<form action="register.php" method="post">
+<table border="1" width="100%" cellpadding="6" cellspacing="0">
+<tr bgcolor="#fff6a8"><th colspan="2" align="left"><font color="#006600">Personal Details</font></th></tr>
+<tr><td width="30%"><label for="name">Full Name *</label></td>
+<td><input type="text" id="name" name="name" size="35" placeholder="Enter full name" required></td></tr>
+<tr><td><label for="email">Email *</label></td>
+<td><input type="email" id="email" name="email" size="35" placeholder="name@college.edu" required></td></tr>
+<tr><td><label for="phone">Mobile Number</label></td>
+<td><input type="tel" id="phone" name="phone" size="20" maxlength="10" pattern="[0-9]{10}" placeholder="10 digits"></td></tr>
+<tr><td><label for="dob">Date of Birth</label></td>
+<td><input type="date" id="dob" name="dob"></td></tr>
+<tr><td>Gender</td>
+<td><input type="radio" id="m" name="gender" value="male" checked><label for="m">Male</label>
+<input type="radio" id="f" name="gender" value="female"><label for="f">Female</label>
+<input type="radio" id="o" name="gender" value="other"><label for="o">Other</label></td></tr>
+<tr bgcolor="#fff6a8"><th colspan="2" align="left"><font color="#990000">Account Details</font></th></tr>
+<tr><td><label for="user">Username *</label></td>
+<td><input type="text" id="user" name="user" size="25" required></td></tr>
+<tr><td><label for="pass">Password *</label></td>
+<td><input type="password" id="pass" name="pass" size="25" minlength="8" required></td></tr>
+<tr><td><label for="cpass">Confirm Password *</label></td>
+<td><input type="password" id="cpass" name="cpass" size="25" minlength="8" required></td></tr>
+<tr bgcolor="#fff6a8"><th colspan="2" align="left"><font color="#cc6600">Academic Details</font></th></tr>
+<tr><td><label for="course">Course</label></td>
+<td><select id="course" name="course">
+<option value="">-- Select Course --</option>
+<option>B.Tech</option><option>B.Sc</option><option>BCA</option><option>MBA</option>
+</select>
+<select name="year"><option>1st Year</option><option>2nd Year</option><option>3rd Year</option></select></td></tr>
+<tr><td>Interests</td>
+<td><input type="checkbox" id="c1" name="interest" value="sports"><label for="c1">Sports</label>
+<input type="checkbox" id="c2" name="interest" value="music"><label for="c2">Music</label>
+<input type="checkbox" id="c3" name="interest" value="coding"><label for="c3">Coding</label>
+<input type="checkbox" id="c4" name="interest" value="arts"><label for="c4">Arts</label></td></tr>
+<tr><td valign="top"><label for="addr">Address</label></td>
+<td><textarea id="addr" name="addr" rows="3" cols="38" placeholder="Enter your address"></textarea></td></tr>
+<tr><td valign="top"><label for="about">About Yourself</label></td>
+<td><textarea id="about" name="about" rows="3" cols="38" maxlength="200" placeholder="Short introduction"></textarea></td></tr>
+<tr><td colspan="2"><input type="checkbox" id="agree" name="agree" required><label for="agree"><small> I confirm that the details given are correct.</small></label></td></tr>
+<tr bgcolor="#fff6a8"><td colspan="2" align="center">
+<input type="submit" value="Register"> <input type="reset" value="Clear Form"> <button type="button">Cancel</button>
+</td></tr>
+</table>
+</form>
+<hr>
+<p align="center"><small>&copy; 2026 College Admissions Office</small></p>
+</td></tr>
+</table>
+</body>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Profile: Selectors, Specificity and Inheritance</title>
+
+  <!-- EXTERNAL CSS: reset, base, selectors, specificity, inheritance -->
+  <link rel="stylesheet" href="style12.css">
+
+  <!-- INTERNAL CSS: column layout and editorial text styling -->
+  <style>
+    .cols {
+      column-count: 3;
+      column-gap: 7mm;
+      column-rule: 1px solid #c5cbd8;
+    }
+
+    .cols p {
+      text-align: justify;
+      text-indent: 6mm;
+      font-size: 9.5pt;
+      line-height: 1.55;
+      margin-bottom: 2.5mm;
+    }
+
+    /* Key terms: bold italic dark amber */
+    .key {
+      font-weight: bold;
+      font-style: italic;
+      color: #b45309;
+    }
+
+    /* Section accent colours */
+    .s1 h2 { color: #0b7285; }
+    .s2 h2 { color: #c2410c; }
+    .s3 h2 { color: #15803d; }
+
+    /* Two-column layout for the live demos */
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6mm;
+      margin-top: 2mm;
+    }
+
+    .demo p.caption,
+    p.caption {
+      background-color: transparent;
+      padding: 0;
+      border-radius: 0;
+      font-size: 8pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1pt;
+      color: #5b6478;
+      margin-bottom: 1.5mm;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sheet">
+
+    <div class="hero">
+      <h1>Student Profile: Selectors, Specificity &amp; Inheritance</h1>
+      <p id="subtitle">A live profile page where every style rule is a CSS lesson: inline, internal and external.</p>
+    </div>
+
+    <!-- 1. PROFILE -->
+    <div class="section s1">
+      <h2>1. Student Snapshot</h2>
+
+      <div class="snap">
+        <div class="cell"><span class="label">Student</span><strong id="student-name">Devanshi Sehgal</strong></div>
+        <div class="cell"><span class="label">Program</span><strong>B.Tech CSE, 1st Year</strong></div>
+        <div class="cell"><span class="label">Semester</span><span class="badge gold">1st Semester</span></div>
+        <div class="cell"><span class="label">Roll No.</span><strong>2610990607</strong></div>
+      </div>
+
+      <div class="cols">
+        <p>
+          Devanshi is a first-year engineering student who enjoys turning design
+          ideas into working pages. She is learning <span class="key">HTML and CSS</span>
+          as part of her course and keeps her practice projects in an online portfolio at
+          <a href="https://example.com/devanshi">example.com/devanshi</a>.
+        </p>
+        <p>
+          Her first-year subjects include
+          <span class="key">Programming Fundamentals</span> <span class="badge" data-grade="A" data-type="core">A</span>,
+          <span class="key">Engineering Mathematics</span> <span class="badge" data-grade="A" data-type="core">A</span> and
+          <span class="key">Web Technologies Lab</span> <span class="badge" data-grade="A" data-type="core lab">A</span>,
+          while <span class="key">Engineering Physics</span>
+          <span class="badge" data-grade="B" data-type="elective">B</span> is the area she is improving.
+        </p>
+        <p>
+          She is looking for beginner-friendly web projects and learning opportunities.
+          She can be reached at <a href="mailto:devanshi@example.com">devanshi@example.com</a>.
+          Her interests include clean design, programming and building well-organised
+          stylesheets.
+        </p>
+      </div>
+    </div>
+
+    <!-- 2. SELECTORS -->
+    <div class="section s2">
+      <h2>2. Selector Types in Action</h2>
+      <div class="cols">
+        <p>
+          <span class="key">Element selectors</span> such as <span class="code">h2</span>,
+          <span class="code">p</span> and <span class="code">a</span> style every tag of that
+          type. <span class="key">Class selectors</span> like <span class="code">.badge</span>
+          and <span class="code">.snap</span> group reusable patterns, while the
+          <span class="key">ID selector</span> <span class="code">#student-name</span> targets
+          the one unique name above.
+        </p>
+        <p>
+          <span class="key">Attribute selectors</span> filter by markup.
+          <span class="code">a[href^="https"]</span> colors web links teal,
+          <span class="code">a[href^="mailto"]</span> colors email links orange, and
+          <span class="code">span[data-grade="A"]</span> turns A-grade badges green while
+          B-grade badges turn amber.
+        </p>
+        <p>
+          <span class="key">Combined selectors</span> add precision:
+          <span class="code">.badge.gold</span> needs both classes,
+          <span class="code">.snap .cell strong</span> is a descendant match,
+          <span class="code">.snap &gt; .cell:first-child</span> is a direct child, and
+          <span class="code">span[data-type~="core"]</span> underlines the core subjects.
+        </p>
+      </div>
+    </div>
+
+    <!-- 3. SPECIFICITY AND INHERITANCE -->
+    <div class="section s3">
+      <h2>3. Specificity &amp; Inheritance</h2>
+      <div class="cols">
+        <p>
+          <span class="key">Specificity</span> decides which rule wins when several target the
+          same element. It is counted as ID, class, element: an
+          <span class="key">ID</span> outweighs any number of classes, a
+          <span class="key">class</span> or attribute outweighs elements, and an
+          <span class="key">inline style</span> outweighs them all.
+        </p>
+        <p>
+          When two rules have equal weight, the one declared <span class="key">later</span>
+          wins. This is why the blue line below beats the grey one, and why the green ID rule
+          overrides both of them regardless of order.
+        </p>
+        <p>
+          <span class="key">Inheritance</span> passes certain properties from parent to child:
+          text properties such as <span class="code">color</span>,
+          <span class="code">font-family</span> and <span class="code">line-height</span> are
+          inherited, while box properties like <span class="code">border</span> and
+          <span class="code">background</span> are not.
+        </p>
+      </div>
+
+      <div class="pair">
+        <div class="demo">
+          <p class="caption">Specificity: which rule wins?</p>
+          <p class="t1">Element + class only: grey, (0,2,1)</p>
+          <p class="t1 t2">Equal weight, declared later: blue wins</p>
+          <p class="t1 t2" id="t3">ID rule added: green wins, (1,0,1)</p>
+          <p class="t1 t2" id="t4" style="color: #be123c;">Inline style added: crimson wins</p>
+        </div>
+
+        <div>
+          <p class="caption">Inheritance: what passes down?</p>
+          <div id="inherit-parent">
+            <p>Parent sets color, serif font and italic. This child inherits all three.</p>
+            <p>Border and background are not inherited by children.</p>
+            <p class="override">This paragraph overrides the inherited color.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
